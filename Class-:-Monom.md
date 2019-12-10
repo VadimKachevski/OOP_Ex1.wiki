@@ -1,4 +1,4 @@
-This Class is can hold a single Monom that is represneted in the way : aX^b
+This Class can hold a single Monom that is represneted in the way : aX^b
 ***
 
 a - is a Double and represent the coefficient.
