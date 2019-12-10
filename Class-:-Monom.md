@@ -1,19 +1,21 @@
 This Class is can hold a single Monom that is represneted in the way : aX^b
+***
+
 a - is a Double and represent the coefficient.
 b - is a Integer and represent the power of the X. 
 
 You can build this Monom using a coefficient and a power, or a String.
 the String must be in a valid format of a Monom.
 Good examples:
-"3x^2"
-"x"
-"1"
-"0.5x^5"
+* "3x^2"
+* "x"
+* "1"
+* "0.5x^5"
 
 Bad examples:
-"3xx^2"
-"3..2x"
-"3x^2.2"
+* "3xx^2"
+* "3..2x"
+* "3x^2.2"
 
 The methods that can be used with a Monom object:
 the initial getters and setters for the coeffienct and power.
