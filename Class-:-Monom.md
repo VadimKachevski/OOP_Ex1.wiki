@@ -28,4 +28,4 @@ the initial getters and setters for the coeffienct and power.
 * equals(Object other) - returns a boolean value if the current Monom is equal logically to the Other object,must be a Function.
 * String toString() - returns the string value of the Monom.
 * initFromString(String s) - returns a function created from the given String.
-* copy() - returns a function that is a copy of the current Monom.
+* copy() - returns a function that is a deep copy of the current Monom.
