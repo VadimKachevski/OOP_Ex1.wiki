@@ -19,7 +19,7 @@ Bad examples:
 
 The methods that can be used with a Monom object:
 the initial getters and setters for the coeffienct and power.
-* f(x) - returns the value Y of the Monom wit the given x.
+* f(x) - returns the value Y of the Monom with the given x.
 * derivative() - returns a Monom representing the derivative of the Monom.
 * isZero() - returns boolean value if the Monom is a zero Monom.
 * add(Monom m) - adding the currnent Monom with the given Monom, the Monoms must be with the same power.
